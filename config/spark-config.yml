@@ -1,0 +1,61 @@
+# Configuración de Apache Spark para RDD-Adventure
+# Este archivo define los parámetros de ejecución de Spark
+
+spark:
+  # Configuración de la aplicación
+  app:
+    name: "RDD-Adventure: Interstellar Travel Analysis"
+    # Para ejecución local: "local[*]" usa todos los cores disponibles
+    # Para cluster: "yarn" o "spark://master:7077"
+    master: "local[*]"
+  
+  # Configuración del driver (proceso principal)
+  driver:
+    memory: "2g"           # Memoria para el driver
+    cores: 2               # Número de cores para el driver
+    maxResultSize: "1g"    # Tamaño máximo de resultados que puede recolectar
+  
+  # Configuración del executor (procesos que ejecutan tareas)
+  executor:
+    memory: "2g"           # Memoria por executor
+    cores: 2               # Cores por executor
+    instances: 2           # Número de executors (para modo cluster)
+  
+  # Configuración de particionamiento
+  default:
+    parallelism: 4         # Número de particiones para transformaciones (shuffle)
+  
+  sql:
+    shuffle:
+      partitions: 4        # Particiones para operaciones SQL shuffle
+  
+  # Serialización (Kryo es más eficiente que Java para objetos complejos)
+  serializer: "org.apache.spark.serializer.KryoSerializer"
+  
+  # Configuración de persistencia
+  storage:
+    memoryFraction: 0.6    # Fracción de heap para almacenamiento en caché
+    unrollFraction: 0.2    # Fracción para deserialización de particiones
+  
+  # Configuración de red
+  network:
+    timeout: "120s"        # Timeout para operaciones de red
+  
+  # Logging y debug
+  eventLog:
+    enabled: false         # Habilitar para UI de historial de aplicaciones
+    dir: "/tmp/spark-events"  # Directorio para logs de eventos
+  
+  # Configuración UI
+  ui:
+    enabled: true          # Web UI en http://localhost:4040
+    port: 4040
+    retainedJobs: 100      # Número de jobs a retener en UI
+    retainedStages: 100    # Número de stages a retener
+
+# Notas de configuración:
+# 1. Para HDFS, cambiar master a la URL del cluster
+# 2. Ajustar memoria según recursos disponibles
+# 3. Parallelism debería ser 2-3x el número de cores totales
+# 4. Para datasets grandes, aumentar executor.memory
+# 5. Habilitar eventLog para análisis post-ejecución

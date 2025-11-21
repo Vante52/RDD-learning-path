@@ -1,0 +1,31 @@
+Nave,Planeta_Destino,Tripulantes,Duracion_Horas,Combustible_Litros,Tipo_Mision
+Enterprise,Andromeda,150,120,50000,Exploracion
+Millennium Falcon,Tatooine,4,48,12000,Comercial
+Nostromo,LV-426,7,360,85000,Mineria
+Serenity,Persephone,9,72,15000,Contrabando
+USS Voyager,Delta Quadrant,141,876000,120000,Exploracion
+Galactica,Caprica,2000,240,200000,Militar
+Rocinante,Ceres,6,96,18000,Investigacion
+Firefly,Ariel,8,84,14500,Rescate
+Discovery,Vulcan,136,168,75000,Cientifica
+Bebop,Mars,4,36,9000,Caza_Recompensas
+Normandy,Citadel,30,144,45000,Militar
+Nebuchadnezzar,Zion,11,480,25000,Resistencia
+Heart of Gold,Magrathea,5,24,8000,Turismo
+TARDIS,Gallifrey,2,0,0,Temporal
+Executor,Endor,279144,96,500000,Militar
+Prometheus,LV-223,17,408,95000,Cientifica
+Event Horizon,Proxima Centauri,20,672,110000,Rescate
+Red Dwarf,Earth,4,3000000,5000,Mineria
+Icarus II,Sun,8,192,60000,Cientifica
+Axiom,Space,600000,4380,1000000,Colonizacion
+Sulaco,LV-426,15,336,88000,Militar
+Daedalus,Atlantis,200,168,150000,Militar
+Andromeda Ascendant,Tarn-Vedra,4000,720,300000,Militar
+Slave I,Kamino,1,60,11000,Caza_Recompensas
+Defiant,Bajor,50,120,35000,Militar
+Planet Express,Omicron Persei,4,52,13000,Entrega
+Elysium,Elysium,850000,8760,2000000,Habitat
+Colonial One,New Caprica,1500,288,180000,Politica
+Pillar of Autumn,Installation 04,800,216,250000,Militar
+SSV Normandy SR-2,Omega,35,156,48000,Militar
